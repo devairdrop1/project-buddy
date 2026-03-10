@@ -60,12 +60,13 @@ export default function TopBar() {
           </div>
 
           {/* Login / Signup */}
-          <Link href="/onboarding" className="topbar-login-btn">
+          {/* Login / Signup */}
+          <a href="/onboarding" onClick={() => localStorage.removeItem('pb_onboarded')} className="topbar-login-btn">
             Log in
-          </Link>
-          <Link href="/onboarding" className="topbar-signup-btn">
+          </a>
+          <a href="/onboarding" onClick={() => localStorage.removeItem('pb_onboarded')} className="topbar-signup-btn">
             Sign up
-          </Link>
+          </a>
         </div>
       </div>
 
@@ -91,10 +92,10 @@ export default function TopBar() {
         }
         .topbar-brand {
           font-family: var(--font-heading);
-          font-size: 15px;
-          font-weight: 700;
+          font-size: 16px;
+          font-weight: 600;
           color: var(--text-primary);
-          letter-spacing: -0.02em;
+          letter-spacing: -0.01em;
         }
         .topbar-right {
           display: flex;
@@ -156,12 +157,13 @@ export default function TopBar() {
           border-bottom: 1px solid var(--border-subtle);
         }
         .notif-title {
-          font-weight: 700;
-          font-size: 14px;
+          font-weight: 600;
+          font-size: 15px;
           color: var(--text-primary);
+          letter-spacing: -0.01em;
         }
         .notif-clear {
-          font-size: 12px;
+          font-size: 13px;
           color: var(--accent);
           cursor: pointer;
           font-weight: 500;
@@ -191,24 +193,24 @@ export default function TopBar() {
           flex: 1;
         }
         .notif-text {
-          font-size: 13px;
+          font-size: 14px;
           color: var(--text-primary);
-          line-height: 1.4;
+          line-height: 1.6;
           margin-bottom: 2px;
         }
         .notif-time {
-          font-size: 11px;
-          color: var(--text-tertiary);
+          font-size: 12px;
+          color: var(--text-meta);
         }
 
         .topbar-login-btn {
           padding: 6px 16px;
-          border-radius: 8px;
+          border-radius: 9999px;
           font-size: 13px;
           font-weight: 500;
           color: var(--text-secondary);
           text-decoration: none;
-          transition: all 0.2s ease;
+          transition: all 0.15s ease;
         }
         .topbar-login-btn:hover {
           color: var(--text-primary);
@@ -216,17 +218,19 @@ export default function TopBar() {
         }
         .topbar-signup-btn {
           padding: 7px 18px;
-          border-radius: 8px;
+          border-radius: 9999px;
           font-size: 13px;
           font-weight: 600;
           background: var(--accent);
           color: white;
           text-decoration: none;
-          transition: all 0.2s ease;
+          transition: all 0.15s ease;
+          box-shadow: 0 4px 12px rgba(99, 102, 241, 0.2);
         }
         .topbar-signup-btn:hover {
-          background: #6B77E0;
-          box-shadow: 0 4px 16px var(--accent-glow-strong);
+          background: #7C83FF;
+          box-shadow: 0 4px 16px rgba(99, 102, 241, 0.4);
+          transform: translateY(-1px);
         }
 
         @media (max-width: 768px) {

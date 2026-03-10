@@ -135,7 +135,7 @@ export default function CreatePostBox({ onPost }) {
         }
         .create-post-placeholder {
           color: var(--text-tertiary);
-          font-size: 14px;
+          font-size: 15px;
           flex: 1;
           padding: 10px 16px;
           border-radius: 10px;
@@ -157,9 +157,11 @@ export default function CreatePostBox({ onPost }) {
           margin-bottom: 12px;
         }
         .create-post-user {
+          font-family: var(--font-heading);
           font-weight: 600;
-          font-size: 14px;
+          font-size: 15px;
           color: var(--text-primary);
+          letter-spacing: -0.01em;
         }
         .create-post-textarea {
           resize: none;

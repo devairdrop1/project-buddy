@@ -37,7 +37,8 @@ export default function PostCard({ post, index = 0 }) {
           </span>
         </div>
         <button
-          className={`connect-btn ${connected ? 'connected' : ''}`}
+          className={connected ? 'btn-secondary' : 'btn-primary'}
+          style={connected ? { padding: '6px 16px', fontSize: '13px' } : { padding: '6px 16px', fontSize: '13px' }}
           onClick={() => setConnected(!connected)}
         >
           {connected ? '✓ Connected' : 'Connect'}
@@ -124,45 +125,27 @@ export default function PostCard({ post, index = 0 }) {
         }
         .post-author-name {
           font-weight: 600;
-          font-size: 14px;
+          font-size: 15px;
           color: var(--text-primary);
           text-decoration: none;
-          transition: color 0.2s;
+          transition: color 0.15s;
+          letter-spacing: -0.01em;
         }
         .post-author-name:hover {
           color: var(--accent);
         }
         .post-meta {
-          font-size: 12px;
-          color: var(--text-tertiary);
+          font-size: 13px;
+          color: var(--text-meta);
           margin-top: 2px;
+          font-weight: 500;
         }
-        .connect-btn {
-          padding: 6px 16px;
-          border-radius: 8px;
-          font-size: 12px;
-          font-weight: 600;
-          cursor: pointer;
-          transition: all 0.2s ease;
-          border: 1px solid var(--border-subtle);
-          background: rgba(94, 106, 210, 0.08);
-          color: var(--accent);
-          font-family: var(--font-body);
-        }
-        .connect-btn:hover {
-          background: rgba(94, 106, 210, 0.15);
-          border-color: var(--accent);
-        }
-        .connect-btn.connected {
-          background: rgba(0, 201, 167, 0.1);
-          color: var(--teal);
-          border-color: rgba(0, 201, 167, 0.2);
-        }
+
         .post-content {
-          font-size: 14px;
-          line-height: 1.65;
+          font-size: 15px;
+          line-height: 1.6;
           color: var(--text-primary);
-          margin-bottom: 12px;
+          margin-bottom: 16px;
           white-space: pre-line;
         }
         .collab-banner {
@@ -205,17 +188,17 @@ export default function PostCard({ post, index = 0 }) {
           flex: 1;
         }
         .project-preview-title {
-          font-weight: 700;
-          font-size: 14px;
+          font-weight: 600;
+          font-size: 15px;
           color: var(--text-primary);
           font-family: var(--font-heading);
-          letter-spacing: -0.02em;
+          letter-spacing: -0.01em;
         }
         .project-preview-desc {
-          font-size: 13px;
+          font-size: 14px;
           color: var(--text-secondary);
-          margin-bottom: 10px;
-          line-height: 1.5;
+          margin-bottom: 12px;
+          line-height: 1.6;
         }
         .project-preview-tags {
           display: flex;

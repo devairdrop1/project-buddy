@@ -39,7 +39,8 @@ export default function PersonCard({ user, compact = false }) {
 
       <div className="person-card-actions">
         <button
-          className={`connect-btn ${connected ? 'connected' : ''}`}
+          className={connected ? 'btn-secondary' : 'btn-primary'}
+          style={{ padding: '6px 14px', fontSize: '12px' }}
           onClick={() => setConnected(!connected)}
         >
           {connected ? '✓ Connected' : 'Connect'}
@@ -70,18 +71,20 @@ export default function PersonCard({ user, compact = false }) {
         }
         .person-card-name {
           font-weight: 600;
-          font-size: ${compact ? '13px' : '14px'};
+          font-size: ${compact ? '14px' : '15px'};
           color: var(--text-primary);
           text-decoration: none;
-          transition: color 0.2s;
+          transition: color 0.15s;
+          letter-spacing: -0.01em;
         }
         .person-card-name:hover {
           color: var(--accent);
         }
         .person-card-meta {
-          font-size: ${compact ? '11px' : '12px'};
-          color: var(--text-tertiary);
-          margin-top: 1px;
+          font-size: ${compact ? '12px' : '13px'};
+          color: var(--text-meta);
+          margin-top: 2px;
+          font-weight: 500;
         }
         .match-badge {
           padding: 4px 10px;
@@ -93,9 +96,9 @@ export default function PersonCard({ user, compact = false }) {
           border: 1px solid rgba(0, 201, 167, 0.2);
         }
         .person-card-bio {
-          font-size: 13px;
+          font-size: 14px;
           color: var(--text-secondary);
-          line-height: 1.5;
+          line-height: 1.6;
         }
         .person-card-skills {
           display: flex;
@@ -119,27 +122,7 @@ export default function PersonCard({ user, compact = false }) {
           gap: 8px;
           align-items: center;
         }
-        .connect-btn {
-          padding: 6px 14px;
-          border-radius: 8px;
-          font-size: 12px;
-          font-weight: 600;
-          cursor: pointer;
-          transition: all 0.2s ease;
-          border: 1px solid var(--border-subtle);
-          background: rgba(94, 106, 210, 0.08);
-          color: var(--accent);
-          font-family: var(--font-body);
-        }
-        .connect-btn:hover {
-          background: rgba(94, 106, 210, 0.15);
-          border-color: var(--accent);
-        }
-        .connect-btn.connected {
-          background: rgba(0, 201, 167, 0.1);
-          color: var(--teal);
-          border-color: rgba(0, 201, 167, 0.2);
-        }
+
         .view-profile-btn {
           padding: 6px 14px;
           border-radius: 8px;

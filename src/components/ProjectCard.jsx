@@ -49,7 +49,7 @@ export default function ProjectCard({ project, compact = false }) {
 
         <style jsx>{`
           .project-card {
-            padding: 18px;
+            padding: 16px;
             cursor: pointer;
             height: 100%;
             display: flex;

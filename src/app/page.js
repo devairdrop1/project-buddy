@@ -339,31 +339,34 @@ export default function HomePage() {
           gap: 24px;
           max-width: 1200px;
           margin: 0 auto;
-          padding: 24px;
+          padding: 32px;
         }
         .feed-column {
-          flex: 0 0 65%;
-          max-width: 65%;
+          flex: 0 0 60%;
+          max-width: 60%;
           min-width: 0;
+          display: flex;
+          flex-direction: column;
+          gap: 24px;
         }
         .right-panel {
-          flex: 0 0 calc(35% - 24px);
-          max-width: calc(35% - 24px);
+          flex: 0 0 calc(40% - 24px);
+          max-width: calc(40% - 24px);
           position: sticky;
-          top: 24px;
+          top: 32px;
           align-self: flex-start;
           display: flex;
           flex-direction: column;
-          gap: 16px;
-          max-height: calc(100vh - 48px);
+          gap: 24px;
+          max-height: calc(100vh - 64px);
           overflow-y: auto;
         }
 
         /* Digest */
         .digest-section {
-          padding: 18px 20px;
-          margin-bottom: 12px;
-          background: linear-gradient(135deg, rgba(94, 106, 210, 0.06), rgba(0, 201, 167, 0.04));
+          padding: 16px;
+          background: linear-gradient(135deg, rgba(99, 102, 241, 0.08), rgba(0, 201, 167, 0.04));
+          border-color: rgba(99, 102, 241, 0.15);
         }
         .digest-header {
           display: flex;
@@ -379,13 +382,15 @@ export default function HomePage() {
         .digest-title {
           font-family: var(--font-heading);
           font-size: 16px;
-          font-weight: 700;
+          font-weight: 600;
           color: var(--text-primary);
           margin-bottom: 2px;
+          letter-spacing: -0.01em;
         }
         .digest-subtitle {
-          font-size: 12px;
+          font-size: 13px;
           color: var(--text-tertiary);
+          line-height: 1.5;
         }
         .digest-btn {
           white-space: nowrap;
@@ -416,9 +421,9 @@ export default function HomePage() {
           margin-top: 1px;
         }
         .digest-text {
-          font-size: 13px;
+          font-size: 14px;
           color: var(--text-primary);
-          line-height: 1.5;
+          line-height: 1.6;
         }
 
         /* Profile Mini */
@@ -432,27 +437,29 @@ export default function HomePage() {
           width: 100%;
         }
         .profile-mini-body {
-          padding: 14px 18px 18px;
+          padding: 16px;
         }
         .profile-mini-header {
           display: flex;
           align-items: center;
           gap: 12px;
           margin-bottom: 14px;
-          margin-top: -24px;
+          margin-top: -32px;
           position: relative;
           z-index: 2;
         }
         .profile-mini-name {
           font-family: var(--font-heading);
-          font-size: 15px;
-          font-weight: 700;
+          font-size: 16px;
+          font-weight: 600;
           color: var(--text-primary);
+          letter-spacing: -0.01em;
         }
         .profile-mini-meta {
-          font-size: 12px;
-          color: var(--text-tertiary);
+          font-size: 13px;
+          color: var(--text-meta);
           margin-top: 2px;
+          font-weight: 500;
         }
         .profile-mini-skills {
           display: flex;
@@ -492,7 +499,7 @@ export default function HomePage() {
 
         /* AI Matches */
         .ai-match-panel {
-          padding: 18px;
+          padding: 16px;
         }
         .ai-match-header {
           display: flex;
@@ -502,10 +509,11 @@ export default function HomePage() {
         }
         .ai-match-title {
           font-family: var(--font-heading);
-          font-size: 15px;
-          font-weight: 700;
+          font-size: 16px;
+          font-weight: 600;
           color: var(--text-primary);
           margin-bottom: 0;
+          letter-spacing: -0.01em;
         }
         .refresh-btn {
           background: rgba(255,255,255,0.05);
@@ -569,22 +577,23 @@ export default function HomePage() {
         }
         .match-card-title {
           font-weight: 600;
-          font-size: 14px;
+          font-size: 15px;
           color: var(--text-primary);
+          letter-spacing: -0.01em;
         }
         .match-percent {
-          font-size: 12px;
-          font-weight: 700;
+          font-size: 13px;
+          font-weight: 600;
           color: var(--teal);
         }
         .match-reason {
-          font-size: 12px;
+          font-size: 14px;
           color: var(--text-secondary);
-          line-height: 1.5;
+          line-height: 1.6;
           margin-bottom: 8px;
         }
         .match-view-link {
-          font-size: 12px;
+          font-size: 13px;
           color: var(--accent);
           font-weight: 600;
           text-decoration: none;
@@ -595,14 +604,15 @@ export default function HomePage() {
 
         /* Trending & People */
         .trending-panel, .people-panel {
-          padding: 18px;
+          padding: 16px;
         }
         .panel-title {
           font-family: var(--font-heading);
-          font-size: 14px;
-          font-weight: 700;
+          font-size: 16px;
+          font-weight: 600;
           color: var(--text-primary);
           margin-bottom: 12px;
+          letter-spacing: -0.01em;
         }
         .trending-tags {
           display: flex;

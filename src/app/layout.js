@@ -5,8 +5,8 @@ import TopBar from "@/components/TopBar";
 
 const roboto = Roboto({
   variable: "--font-roboto",
+  weight: ["400", "500", "700"],
   subsets: ["latin"],
-  weight: ["300", "400", "500", "700", "900"],
 });
 
 export const metadata = {
@@ -17,8 +17,8 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className="dark">
-      <body className={`${roboto.variable} antialiased`}>
+    <html lang="en" className={`dark ${roboto.variable}`}>
+      <body className="antialiased">
         <Sidebar />
         <TopBar />
         <main className="main-content">{children}</main>
